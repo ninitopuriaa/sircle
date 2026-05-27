@@ -1,0 +1,95 @@
+
+body{
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial;
+}
+
+.main{
+    width: 600px;
+    position: relative;
+}
+
+.circles{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    z-index: 2;
+}
+
+.circle{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 4px solid #dbe4ff;
+    background: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 28px;
+    color: #7c87a3;
+
+    transition: 0.4s ease;
+}
+
+.circle.active{
+    border-color: #2979ff;
+}
+
+.progress-bar{
+    position: absolute;
+    top: 30px;
+    left: 0;
+
+    width: 100%;
+    height: 6px;
+
+    background: #dbe4ff;
+    z-index: 1;
+}
+
+.indicator{
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    height: 100%;
+    width: 0%;
+
+    background: #2979ff;
+
+    transition: width 0.4s ease;
+}
+
+.buttons{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    gap: 20px;
+}
+
+button{
+    width: 120px;
+    height: 45px;
+    border: none;
+    border-radius: 10px;
+
+    background: #2979ff;
+    color: white;
+
+    font-size: 22px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:disabled{
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
